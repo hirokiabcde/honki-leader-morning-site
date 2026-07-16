@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">本気のリーダーの朝会 ロゴ仮配置</title>
+  <desc id="desc">オレンジの円形に朝の文字を載せた差し替え用ロゴ</desc>
+  <defs>
+    <linearGradient id="g" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f09b56"/>
+      <stop offset="100%" stop-color="#bf5d21"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>
+  <text x="120" y="140" text-anchor="middle" font-family="'Shippori Mincho', serif" font-size="92" fill="#fffaf3">朝</text>
+</svg>

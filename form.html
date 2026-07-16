@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>登壇者 自薦・他薦フォーム項目 | 本気のリーダーの朝会</title>
+    <meta
+      name="description"
+      content="本気のリーダーの朝会 登壇者の自薦・他薦Googleフォームに入れる項目設計。"
+    />
+    <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&amp;family=Zen+Maru+Gothic:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="form-page">
+    <header class="site-header" data-scrolled="true">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo-mark.svg" alt="本気のリーダーの朝会 ロゴ" />
+        <span>本気のリーダーの朝会</span>
+      </a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="index.html#about">朝会とは</a>
+        <a href="index.html#access">会場・主催</a>
+        <a href="index.html#speaker">登壇者推薦</a>
+        <a href="zukan.html">参加者図鑑</a>
+      </nav>
+      <a class="nav-cta" href="index.html">戻る</a>
+    </header>
+
+    <main>
+      <section class="form-hero">
+        <p class="eyebrow">Googleフォーム設計</p>
+        <h1>登壇者 自薦・他薦フォーム項目</h1>
+        <p>
+          実際のGoogleフォームはすでに公開済みです。このページでは、どんな項目で設計しているかを
+          運営向けに確認できるようにしています。回答先は登壇者管理シートに連携する想定です。
+        </p>
+        <div class="form-actions">
+          <a
+            class="button primary"
+            href="https://forms.gle/Mpipm1Po5nPDqeVV6"
+            target="_blank"
+            rel="noopener noreferrer"
+            >登壇者フォームを開く</a
+          >
+          <a class="button secondary" href="create-google-form.gs">Apps Scriptを見る</a>
+        </div>
+      </section>
+
+      <section class="section form-design">
+        <div class="question-group">
+          <h2>1. 推薦区分</h2>
+          <ul>
+            <li>自薦 / 他薦（必須・ラジオボタン）</li>
+            <li>推薦者の氏名（必須）</li>
+            <li>推薦者の連絡先メールアドレス（必須）</li>
+            <li>推薦者の所属・肩書（任意）</li>
+          </ul>
+        </div>
+
+        <div class="question-group">
+          <h2>2. 候補者情報</h2>
+          <ul>
+            <li>候補者氏名（必須）</li>
+            <li>所属・会社名・団体名（必須）</li>
+            <li>肩書・役割（必須）</li>
+            <li>活動エリア（必須）</li>
+            <li>Webサイト / SNS URL（任意）</li>
+            <li>候補者の連絡先（わかる範囲で）</li>
+          </ul>
+        </div>
+
+        <div class="question-group">
+          <h2>3. 登壇してほしい理由</h2>
+          <ul>
+            <li>どんな挑戦をしている人か（必須・長文）</li>
+            <li>朝会で話してほしいテーマ（必須・長文）</li>
+            <li>若者に届けてほしいメッセージ（必須・長文）</li>
+            <li>本気のリーダーの朝会との親和性（任意・長文）</li>
+            <li>過去に登壇したことがあるか（わかる範囲で）</li>
+          </ul>
+        </div>
+
+        <div class="question-group">
+          <h2>4. 登壇条件</h2>
+          <ul>
+            <li>登壇可能そうな時期（任意）</li>
+            <li>オンライン / 現地どちらがよさそうか（任意）</li>
+            <li>運営から連絡してよいか（必須・はい / いいえ）</li>
+            <li>補足・伝えておきたいこと（任意）</li>
+          </ul>
+        </div>
+
+        <div class="copy-box">
+          <h2>フォーム説明文案</h2>
+          <p>
+            本気のリーダーの朝会では、「次の誰かのために」という理念のもと、
+            北海道で本気で挑戦している方、若者に想いを届けたい方の登壇候補を募集しています。
+            自薦・他薦どちらでも構いません。いただいた内容は運営委員会で確認し、
+            登壇依頼の参考にさせていただきます。
+          </p>
+          <p>
+            現在は公開済みのGoogleフォームを利用できます。必要であれば、
+            <code>create-google-form.gs</code> を使って同内容のフォームを再生成することもできます。
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
